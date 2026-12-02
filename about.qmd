@@ -2,4 +2,20 @@
 title: "About"
 ---
 
-About this site
+I'm Noah, a student studying economics with a focus on national security and industry.
+
+My main interest is where capital, technology, and defense meet: how emerging companies scale, how supply chains for critical materials hold up under pressure, and how investment decisions shape long-term capability.
+
+Outside the classroom I spend most of my time training and reading.
+
+## Interests
+
+- Defense-tech venture capital
+- Critical minerals and semiconductor supply chains
+- International relations
+- Quantitative methods
+- Endurance training
+
+## Contact
+
+GitHub: <https://github.com/noahghaack-code>

@@ -1,7 +1,19 @@
 ---
-title: "Noah's Site"
+title: "Noah"
+subtitle: "Economics, defense technology, and the systems behind them"
 ---
 
-This is a Quarto website.
+## Focus Areas
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+- **Economics.** Markets, incentives, and how policy shapes industrial capacity.
+- **Defense technology.** How new technology moves from startup to fielded capability, and how it is funded.
+- **Critical minerals and supply chains.** Where key inputs come from, who controls them, and what breaks when they are disrupted. Current interest: silicon carbide wafers.
+- **Quantitative finance.** Data-driven approaches to pricing and risk.
+
+## Training
+
+Endurance and strength work: running, rucking, lifting. I train for long efforts under load.
+
+## This Site
+
+Built with [Quarto](https://quarto.org) and hosted on GitHub Pages. Source: <https://github.com/noahghaack-code/my-site>
