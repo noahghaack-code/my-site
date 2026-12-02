@@ -4,13 +4,48 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "I’m Noah, a student studying economics with a focus on national security and industry.\nMy main interest is where capital, technology, and defense meet: how emerging companies scale, how supply chains for critical materials hold up under pressure, and how investment decisions shape long-term capability.\nOutside the classroom I spend most of my time training and reading."
+  },
+  {
+    "objectID": "about.html#interests",
+    "href": "about.html#interests",
+    "title": "About",
+    "section": "Interests",
+    "text": "Interests\n\nDefense-tech venture capital\nCritical minerals and semiconductor supply chains\nInternational relations\nQuantitative methods\nEndurance training"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\nGitHub: https://github.com/noahghaack-code"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Noah’s Site",
+    "title": "Noah",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Economics. Markets, incentives, and how policy shapes industrial capacity.\nDefense technology. How new technology moves from startup to fielded capability, and how it is funded.\nCritical minerals and supply chains. Where key inputs come from, who controls them, and what breaks when they are disrupted. Current interest: silicon carbide wafers.\nQuantitative finance. Data-driven approaches to pricing and risk."
+  },
+  {
+    "objectID": "index.html#focus-areas",
+    "href": "index.html#focus-areas",
+    "title": "Noah",
+    "section": "",
+    "text": "Economics. Markets, incentives, and how policy shapes industrial capacity.\nDefense technology. How new technology moves from startup to fielded capability, and how it is funded.\nCritical minerals and supply chains. Where key inputs come from, who controls them, and what breaks when they are disrupted. Current interest: silicon carbide wafers.\nQuantitative finance. Data-driven approaches to pricing and risk."
+  },
+  {
+    "objectID": "index.html#training",
+    "href": "index.html#training",
+    "title": "Noah",
+    "section": "Training",
+    "text": "Training\nEndurance and strength work: running, rucking, lifting. I train for long efforts under load."
+  },
+  {
+    "objectID": "index.html#this-site",
+    "href": "index.html#this-site",
+    "title": "Noah",
+    "section": "This Site",
+    "text": "This Site\nBuilt with Quarto and hosted on GitHub Pages. Source: https://github.com/noahghaack-code/my-site"
   }
 ]

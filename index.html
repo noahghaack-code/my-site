@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Noah’s Site</title>
+<title>Noah – Noah’s Site</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -115,15 +115,24 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#focus-areas" id="toc-focus-areas" class="nav-link active" data-scroll-target="#focus-areas">Focus Areas</a></li>
+  <li><a href="#training" id="toc-training" class="nav-link" data-scroll-target="#training">Training</a></li>
+  <li><a href="#this-site" id="toc-this-site" class="nav-link" data-scroll-target="#this-site">This Site</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Noah’s Site</h1>
+<h1 class="title">Noah</h1>
+<p class="subtitle lead">Economics, defense technology, and the systems behind them</p>
 </div>
 
 
@@ -140,10 +149,25 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This is a Quarto website.</p>
-<p>To learn more about Quarto websites visit <a href="https://quarto.org/docs/websites" class="uri">https://quarto.org/docs/websites</a>.</p>
+<section id="focus-areas" class="level2">
+<h2 class="anchored" data-anchor-id="focus-areas">Focus Areas</h2>
+<ul>
+<li><strong>Economics.</strong> Markets, incentives, and how policy shapes industrial capacity.</li>
+<li><strong>Defense technology.</strong> How new technology moves from startup to fielded capability, and how it is funded.</li>
+<li><strong>Critical minerals and supply chains.</strong> Where key inputs come from, who controls them, and what breaks when they are disrupted. Current interest: silicon carbide wafers.</li>
+<li><strong>Quantitative finance.</strong> Data-driven approaches to pricing and risk.</li>
+</ul>
+</section>
+<section id="training" class="level2">
+<h2 class="anchored" data-anchor-id="training">Training</h2>
+<p>Endurance and strength work: running, rucking, lifting. I train for long efforts under load.</p>
+</section>
+<section id="this-site" class="level2">
+<h2 class="anchored" data-anchor-id="this-site">This Site</h2>
+<p>Built with <a href="https://quarto.org">Quarto</a> and hosted on GitHub Pages. Source: <a href="https://github.com/noahghaack-code/my-site" class="uri">https://github.com/noahghaack-code/my-site</a></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -219,7 +243,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/noahghaack-code\.github\.io\/my-site\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
